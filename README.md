@@ -1,6 +1,6 @@
 # Tejan Kumar Parida
 
-**Data scientist in Newcastle, UK.** MSc Data Science (Northumbria University, 2026), with three years of client-facing service management at Infosys and experience co-founding a food-tech company.
+**Data scientist in Newcastle, UK.** AI Engineer Intern (part-time) at HairHealthAI, working on computer vision. MSc Data Science (Northumbria University, 2026), with three years of client-facing service management at Infosys and experience co-founding a food-tech company.
 
 I work on evaluating machine learning and language models, and on explaining the results to people who don't write code.
 
