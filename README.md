@@ -6,7 +6,7 @@ I work on evaluating machine learning and language models, and on explaining the
 
 ### Projects
 
-**[Testing TV Crime Claims with Spark SQL](https://github.com/paridatejan/uk-crime-claims-spark-sql)**: 65 million police records, seven SQL files and three claims from a TV documentary. None held up as stated. Also corrects errors in my original coursework, including per-person rates that left out part of the population.
+**[Testing TV Crime Claims with Spark SQL](https://github.com/paridatejan/uk-crime-claims-spark-sql)**: 65 million police records, seven SQL files and three claims from a TV documentary. None held up as stated. Uses window functions, CTEs and data-quality checks to decide which police forces and years can be compared fairly.
 
 **[Malaria Cell Classifier](https://github.com/paridatejan/malaria-cell-classifier)**: a small neural network that detects malaria in blood cell images. 95.8% accuracy on patients it never saw, against 66.3% for a simple baseline, with a threshold tuned to miss fewer infections.
 
